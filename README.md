@@ -2,7 +2,7 @@
 
 I'm into systems, backend engineering, operating systems, and networking — mostly learning by building things from scratch, breaking them, and seeing how they work underneath.
  
-- **Exploring:** Distributed systems (*Designing Data-Intensive Applications*), Linux internals, and self-hosting servers
+- **Exploring:** Distributed systems (*Designing Data-Intensive Applications*), Linux internals, and self-hosting
 - **Practicing:** C++ problems on LeetCode
 
 ### Tech Stack
